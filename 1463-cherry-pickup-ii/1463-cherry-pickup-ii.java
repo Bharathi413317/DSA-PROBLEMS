@@ -18,15 +18,15 @@ class Solution {
             return dp[r][c1][c2];
         }
 
-        int a = rec2(matrix, r + 1, c1 - 1, c2 - 1, dp);
-        int b = rec2(matrix, r + 1, c1 - 1, c2, dp);
-        int c = rec2(matrix, r + 1, c1 - 1, c2 + 1, dp);
-        int d = rec2(matrix, r + 1, c1, c2 - 1, dp);
-        int e = rec2(matrix, r + 1, c1, c2, dp);
-        int f = rec2(matrix, r + 1, c1, c2 + 1, dp);
-        int g = rec2(matrix, r + 1, c1 + 1, c2 - 1, dp);
-        int h = rec2(matrix, r + 1, c1 + 1, c2, dp);
-        int i = rec2(matrix, r + 1, c1 + 1, c2 + 1, dp);
+        int a = rec1(matrix, r + 1, c1 - 1, c2 - 1, dp);
+        int b = rec1(matrix, r + 1, c1 - 1, c2, dp);
+        int c = rec1(matrix, r + 1, c1 - 1, c2 + 1, dp);
+        int d = rec1(matrix, r + 1, c1, c2 - 1, dp);
+        int e = rec1(matrix, r + 1, c1, c2, dp);
+        int f = rec1(matrix, r + 1, c1, c2 + 1, dp);
+        int g = rec1(matrix, r + 1, c1 + 1, c2 - 1, dp);
+        int h = rec1(matrix, r + 1, c1 + 1, c2, dp);
+        int i = rec1(matrix, r + 1, c1 + 1, c2 + 1, dp);
 
         int sum = matrix[r][c1];
         if (c1 != c2) sum += matrix[r][c2];
@@ -37,9 +37,9 @@ class Solution {
         return dp[r][c1][c2];
     }
 
-    public int rec2(int[][] matrix, int r, int c1, int c2, int[][][] dp) {
-        return rec1(matrix, r, c1, c2, dp);
-    }
+    // public int rec2(int[][] matrix, int r, int c1, int c2, int[][][] dp) {
+    //     return rec1(matrix, r, c1, c2, dp);
+    // }
 
     public int cherryPickup(int[][] matrix) {
         int n = matrix.length;
