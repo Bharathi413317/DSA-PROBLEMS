@@ -26,6 +26,7 @@
 | [0322-coin-change](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0354-russian-doll-envelopes) |
+| [0416-partition-equal-subset-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -386,6 +387,7 @@
 | [0322-coin-change](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0337-house-robber-iii) |
 | [0354-russian-doll-envelopes](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0354-russian-doll-envelopes) |
+| [0416-partition-equal-subset-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
@@ -628,6 +630,7 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
@@ -668,4 +671,8 @@
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0881-boats-to-save-people) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
