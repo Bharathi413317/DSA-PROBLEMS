@@ -529,6 +529,7 @@
 | [1075-project-employees-i](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1075-project-employees-i) |
 | [1084-sales-analysis-iii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1084-sales-analysis-iii) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1141-user-activity-for-the-past-30-days-i) |
+| [1211-queries-quality-and-percentage](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1211-queries-quality-and-percentage) |
 ## Topological Sort
 |  |
 | ------- |
