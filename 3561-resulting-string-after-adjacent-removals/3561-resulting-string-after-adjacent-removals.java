@@ -1,8 +1,8 @@
 class Solution {
     public String resultingString(String s) {
         Stack<Character>st=new Stack<>();
-        
-        for(int i=0;i<s.length();i++){
+        st.push(s.charAt(0));
+        for(int i=1;i<s.length();i++){
                if(!st.isEmpty()){
               if(Math.abs(s.charAt(i)-(st.peek()))==1 || (s.charAt(i)=='a' && st.peek()=='z')|| (s.charAt(i)=='z' && st.peek()=='a') ){
                 st.pop();
