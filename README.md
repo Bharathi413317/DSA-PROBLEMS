@@ -43,6 +43,7 @@
 | [0994-rotting-oranges](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1020-number-of-enclaves) |
+| [1049-last-stone-weight-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -404,6 +405,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0931-minimum-falling-path-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 | [1463-cherry-pickup-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -638,6 +640,7 @@
 | [0322-coin-change](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
+| [1049-last-stone-weight-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -682,6 +685,7 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 ## Combinatorics
 |  |
 | ------- |
