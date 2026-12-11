@@ -1,5 +1,3 @@
-
-
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
         int n = s.length(), m = t.length();
