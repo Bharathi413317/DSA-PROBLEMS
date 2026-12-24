@@ -347,6 +347,7 @@
 | [0013-roman-to-integer](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0096-unique-binary-search-trees) |
+| [0319-bulb-switcher](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0509-fibonacci-number) |
@@ -724,4 +725,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
