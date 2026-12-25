@@ -16,6 +16,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0130-surrounded-regions) |
 | [0152-maximum-product-subarray](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0200-number-of-islands) |
@@ -96,6 +97,7 @@
 | [0013-roman-to-integer](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0013-roman-to-integer) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0127-word-ladder) |
+| [0169-majority-element](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -115,6 +117,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0004-median-of-two-sorted-arrays) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0654-maximum-binary-tree](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0654-maximum-binary-tree) |
 ## Tree
@@ -572,6 +575,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3960-frequency-balance-subarray](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3960-frequency-balance-subarray) |
@@ -586,6 +590,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0354-russian-doll-envelopes) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -736,4 +741,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0319-bulb-switcher) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
