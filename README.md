@@ -20,6 +20,7 @@
 | [0198-house-robber](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0221-maximal-square) |
 | [0238-product-of-array-except-self](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0238-product-of-array-except-self) |
 | [0300-longest-increasing-subsequence](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -399,6 +400,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0322-coin-change) |
@@ -517,6 +519,7 @@
 | [0064-minimum-path-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0200-number-of-islands) |
+| [0221-maximal-square](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0221-maximal-square) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0733-flood-fill) |
