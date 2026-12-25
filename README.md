@@ -71,6 +71,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3483-unique-3-digit-even-numbers) |
+| [3522-calculate-score-after-performing-instructions](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -103,6 +104,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3483-unique-3-digit-even-numbers) |
+| [3522-calculate-score-after-performing-instructions](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -206,6 +208,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3407-substring-matching-pattern](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3407-substring-matching-pattern) |
 | [3498-reverse-degree-of-a-string](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3498-reverse-degree-of-a-string) |
+| [3522-calculate-score-after-performing-instructions](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3983-subsequence-after-one-replacement](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3983-subsequence-after-one-replacement) |
@@ -376,6 +379,7 @@
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3498-reverse-degree-of-a-string) |
+| [3522-calculate-score-after-performing-instructions](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
