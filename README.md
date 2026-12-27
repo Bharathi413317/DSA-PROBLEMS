@@ -218,6 +218,7 @@
 | [3522-calculate-score-after-performing-instructions](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3983-subsequence-after-one-replacement) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 | [4026-maximum-gap-between-stations](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/4026-maximum-gap-between-stations) |
@@ -372,6 +373,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3870-count-commas-in-range) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3894-traffic-signal-color) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## Recursion
 |  |
@@ -389,6 +391,7 @@
 | [3522-calculate-score-after-performing-instructions](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
