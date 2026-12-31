@@ -206,6 +206,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1668-maximum-repeating-substring](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1668-maximum-repeating-substring) |
 | [1844-replace-all-digits-with-characters](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
@@ -440,6 +441,7 @@
 | [1049-last-stone-weight-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1143-longest-common-subsequence) |
 | [1463-cherry-pickup-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1463-cherry-pickup-ii) |
+| [1668-maximum-repeating-substring](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1668-maximum-repeating-substring) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [3665-twisted-mirror-path-count](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3693-climbing-stairs-ii) |
@@ -711,6 +713,7 @@
 ## String Matching
 |  |
 | ------- |
+| [1668-maximum-repeating-substring](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/1668-maximum-repeating-substring) |
 | [3407-substring-matching-pattern](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/3407-substring-matching-pattern) |
 ## DP on Trees
 |  |
