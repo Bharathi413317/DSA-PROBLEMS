@@ -335,6 +335,7 @@
 | [0098-validate-binary-search-tree](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0098-validate-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0278-first-bad-version](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0354-russian-doll-envelopes) |
 | [0450-delete-node-in-a-bst](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0450-delete-node-in-a-bst) |
@@ -766,4 +767,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0169-majority-element) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
