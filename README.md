@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0011-container-with-most-water) |
+| [0031-next-permutation](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0064-minimum-path-sum) |
@@ -462,6 +463,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0031-next-permutation](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0151-reverse-words-in-a-string) |
 | [0647-palindromic-substrings](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0647-palindromic-substrings) |
 | [0881-boats-to-save-people](https://github.com/Bharathi413317/DSA-PROBLEMS/tree/master/0881-boats-to-save-people) |
